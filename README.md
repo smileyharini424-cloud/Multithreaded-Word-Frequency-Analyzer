@@ -49,3 +49,6 @@ Multithreaded-Word-Frequency-Analyzer/
 |   |-- performance.csv
 |
 |-- README.md
+
+Author:
+V.Harini
